@@ -1,0 +1,14 @@
+driver_id,split
+gA/1,train
+gA/5,train
+gB/10,validation
+gB/6,train
+gB/7,train
+gB/9,train
+gC/13,test
+gC/14,test
+gE/29,train
+gF/23,validation
+gZ/33,train
+gZ/36,train
+gZ/37,train

@@ -1,0 +1,14 @@
+{
+  "recording": null,
+  "eye_seconds": 1.5,
+  "eye_stride": 0.5,
+  "yawn_seconds": 6.0,
+  "yawn_stride": 2.0,
+  "calibration_seconds": 10.0,
+  "max_gap_seconds": 0.12,
+  "smoothing_alpha": 0.7,
+  "eye_threshold": 0.65,
+  "perclos_threshold": 0.2,
+  "yawn_threshold": 0.35,
+  "seed": 42
+}
