@@ -1,0 +1,3 @@
+time,elapsed_s,event,state,eye_model,yawn_model,head_pitch_deg,face_detected,blinks_per_min,alerts,yawns,detail
+2026-12-07T15:51:10,0.0,CALIBRATING,CALIBRATING,nan,nan,nan,1,,0,0,
+2026-12-07T15:51:11,1.0,,CALIBRATING,nan,nan,nan,1,,0,0,

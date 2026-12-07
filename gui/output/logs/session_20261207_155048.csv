@@ -1,0 +1,8 @@
+time,elapsed_s,event,state,eye_model,yawn_model,head_pitch_deg,face_detected,blinks_per_min,alerts,yawns,detail
+2026-12-07T15:50:50,0.0,CALIBRATING,CALIBRATING,nan,nan,nan,0,,0,0,
+2026-12-07T15:50:51,1.0,,CALIBRATING,nan,nan,nan,0,,0,0,
+2026-12-07T15:50:52,2.0,,CALIBRATING,nan,nan,nan,0,,0,0,
+2026-12-07T15:50:53,3.0,,CALIBRATING,nan,nan,nan,0,,0,0,
+2026-12-07T15:50:54,4.1,,CALIBRATING,nan,nan,nan,0,,0,0,
+2026-12-07T15:50:55,5.1,,CALIBRATING,nan,nan,nan,0,,0,0,
+2026-12-07T15:50:56,6.1,,CALIBRATING,nan,nan,nan,0,,0,0,
